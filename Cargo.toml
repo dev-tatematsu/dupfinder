@@ -1,0 +1,10 @@
+[package]
+name = "dupfinder"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+rfd = "0.15"
+walkdir = "2"
+blake3 = "1"
